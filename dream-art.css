@@ -1,0 +1,50 @@
+/* Atmospheres are printed inside the illustration window. The subject stays legible. */
+.fp-atmosphere { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+.fp-atmosphere i,.fp-atmosphere::before,.fp-atmosphere::after { position:absolute; display:block; }
+.fp-atmosphere::before,.fp-atmosphere::after { content:""; }
+.fp-front[data-dream] .fp-art-glaze { opacity:.11 }
+.fp-edition-mark { position:absolute; bottom:3.5%; right:2.8%; padding:.22em .62em; border:1px solid #efe1bdc9; border-radius:8px 1px; background:#3d3f49c4; color:#fff7e5; font:600 clamp(6px,3.5cqi,13px)/1.25 'Songti SC',Georgia,serif; letter-spacing:.09em; text-shadow:0 1px 2px #42332d; pointer-events:none }
+.fp-front[data-dream=dawn] { --fp-foil:#bd924f }
+.fp-front[data-dream=dawn]:not(.fp-handpaint) .fp-picture img {filter:sepia(.19) saturate(1.12) brightness(1.04)}
+.fp-sky-dawn {background:linear-gradient(128deg,#ffde9b65,transparent 44%);mix-blend-mode:screen}
+.fp-sky-dawn::before {inset:-20%;background:linear-gradient(130deg,transparent 17%,#ffe9ae60 18%,transparent 21%,#ffecd98a 25%,transparent 31%);transform:rotate(-9deg)}
+.fp-sky-dawn i {left:13%;top:19%;width:1.4%;aspect-ratio:1;border-radius:50%;background:#fff4cc;box-shadow:0 0 4px #ffe19f;}
+.fp-sky-dawn i:nth-child(2){left:22%;top:32%}.fp-sky-dawn i:nth-child(3){left:37%;top:12%}
+.fp-front[data-dream=rain] { --fp-foil:#89a8b3 }
+.fp-front[data-dream=rain]:not(.fp-handpaint) .fp-picture img {filter:saturate(.76) brightness(.94)}
+.fp-sky-rain {background:linear-gradient(127deg,#547d9e45,transparent 55%,#628a9e25)}
+.fp-sky-rain i {left:12%;top:18%;width:2.8%;aspect-ratio:.72;border-radius:65% 48% 55% 48%;background:radial-gradient(ellipse at 37% 28%,#ffffffb8,transparent 40%);border:.7px solid #cdedf8b0;box-shadow:inset 0 -1px 2px #40556c9c,0 1px 2px #24344044;transform:rotate(15deg)}
+.fp-sky-rain i:nth-child(2){left:86%;top:36%;width:2.1%}.fp-sky-rain i:nth-child(3){left:17%;top:73%;width:1.7%}
+.fp-front[data-dream=moon] { --fp-foil:#97a4bd }
+.fp-front[data-dream=moon]:not(.fp-handpaint) .fp-picture img {filter:saturate(.83) brightness(.85)}
+.fp-sky-moon {background:linear-gradient(163deg,#344f864f,transparent 67%,#657ab432)}
+.fp-sky-moon::before{width:15%;aspect-ratio:1;top:8%;right:8%;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fffcef,#e6e5ce 68%,#b9c9de);box-shadow:0 0 13px #fff2d988,0 0 28px #d6ddff55}
+.fp-sky-moon i,.fp-sky-reverse i {left:74%;top:11%;width:2.5%;aspect-ratio:1;background:#fff4c8;clip-path:polygon(50% 0,58% 39%,100% 50%,60% 58%,50% 100%,40% 58%,0 50%,40% 41%)}
+.fp-sky-moon i:nth-child(2),.fp-sky-reverse i:nth-child(2){left:88%;top:31%;width:2%}
+.fp-sky-moon i:nth-child(3),.fp-sky-reverse i:nth-child(3){left:23%;top:18%;width:1.9%}
+.fp-front[data-dream=bloom] { --fp-foil:#c39689 }
+.fp-front[data-dream=bloom]:not(.fp-handpaint) .fp-picture img {filter:sepia(.1) saturate(1.12)}
+.fp-sky-bloom {background:linear-gradient(148deg,#e5acbc3a,transparent 48%,#e6c9772a)}
+.fp-sky-bloom i {width:6%;aspect-ratio:.69;top:12%;right:11%;border-radius:85% 10% 80% 24%;background:linear-gradient(55deg,#b760769f,#ffd6dead 59%,#fff1d8de);box-shadow:inset 1px 0 1px #fff1dcaa;transform:rotate(32deg)}
+.fp-sky-bloom i:nth-child(2){top:28%;right:17%;width:3.5%;transform:rotate(-25deg)}.fp-sky-bloom i:nth-child(3){top:75%;left:8%;width:4.8%;transform:rotate(74deg)}
+.fp-front[data-dream=glass] { --fp-foil:#87ada8 }
+.fp-front[data-dream=glass]:not(.fp-handpaint) .fp-picture img {filter:saturate(1.08) contrast(.96)}
+.fp-sky-glass {background:linear-gradient(125deg,#c1fff62a,transparent 31%,#f6ffef24 64%,#b0dcff32);box-shadow:inset 0 0 9px #dcffff7a;}
+.fp-sky-glass::before{inset:0;background:conic-gradient(from 24deg at 0% 100%,#caedff4d,transparent 8deg,#c4ffdf40 9deg,transparent 13deg,#f3ccff3b 14deg,transparent 19deg);mix-blend-mode:screen}
+.fp-sky-glass i {height:4.8%;aspect-ratio:1;left:10%;top:81%;border-radius:50%;border:.8px solid #e1ffffb3;background:radial-gradient(circle at 27% 24%,#fffce8d4,transparent 29%,#b4e3ec22 58%,#74b3ca36);box-shadow:0 1px 2px #3c6d7a40}
+.fp-sky-glass i:nth-child(2){left:17%;top:74%;height:2.8%}.fp-sky-glass i:nth-child(3){left:91%;top:19%;height:3.8%}
+.fp-front[data-dream=reverse] {--fp-foil:#aa96b0}
+.fp-front[data-dream=reverse]:not(.fp-handpaint) .fp-picture img {filter:saturate(.8) brightness(.91)}
+.fp-sky-reverse{background:radial-gradient(ellipse at 92% 2%,#5647748a,transparent 52%),linear-gradient(143deg,#aa88b749,transparent 50%,#49677946)}
+.fp-sky-reverse::before,.fp-sky-reverse::after{right:-19%;top:-13%;width:62%;height:45%;border:1px solid #f2deb18c;border-radius:50%;transform:rotate(32deg)}
+.fp-sky-reverse::after{top:-19%;right:-18%;border-style:dotted;}
+.fp-handpaint .fp-sky-moon::before,.fp-handpaint .fp-sky-reverse::before,.fp-handpaint .fp-sky-reverse::after{display:none}
+.fp-handpaint .fp-atmosphere{background-color:transparent;opacity:.8}
+.fp-inspector .fp-sky-dawn i,.fp-inspector .fp-sky-moon i,.fp-inspector .fp-sky-reverse i {animation:fp-dust-breathe 6s ease-in-out infinite alternate}
+.fp-inspector .fp-sky-moon::before {animation:fp-moon-glow 8s ease-in-out infinite alternate}
+.fp-inspector .fp-sky-rain i,.fp-inspector .fp-sky-bloom i,.fp-inspector .fp-sky-glass i {animation:fp-weather-drift 8s ease-in-out infinite alternate}
+.fp-inspector .fp-sky-bloom {--fp-drift:63%}.fp-inspector .fp-sky-glass {--fp-drift:-95%}
+.fp-inspector .fp-atmosphere i:nth-child(2){animation-delay:-3s}.fp-inspector .fp-atmosphere i:nth-child(3){animation-delay:-4.8s}
+@keyframes fp-weather-drift{from{translate:0 0}to{translate:10% var(--fp-drift,40%)}}
+@keyframes fp-moon-glow{from{opacity:.80}to{opacity:1}}
+@keyframes fp-dust-breathe{from{opacity:.25;scale:.78}to{opacity:.94;scale:1}}
