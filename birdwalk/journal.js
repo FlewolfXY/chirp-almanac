@@ -35,7 +35,7 @@ const instructions=[
   ['hear','听听在哪里','轻点「循声」，镜头会移向一位鸟友。金色声圈提示它的位置。再点一次，换个方向听。'],
   ['focus','看清一只鸟','轻点小鸟就能跟随它。也可以举起望远镜，拖动取景，双指或滚轮调倍率。看清后，手记会自动记下它。'],
   ['camera','等一个动作','动作会变，稍微多看一会儿。按快门收藏这一瞬，手记里可以加星，也可以保存照片。'],
-  ['invite','约在湖边','打开地图，点「邀请朋友来这里」复制地点链接。朋友打开就能从这片风景开始散步。每个人都有自己的手记。']
+  ['invite','约在湖边','打开地图，点「邀请朋友来这里」复制地点链接。朋友打开就能从这片风景开始散步。也可以长按邀请链接分享。每个人都有自己的手记。']
 ]
 export function bindJournal({go,sound,active,review,onClose}){
   const dialog=document.querySelector('#sheet')
@@ -153,14 +153,23 @@ export function bindJournal({go,sound,active,review,onClose}){
         link.hash=where.id
         const status=dialog.querySelector('.invite-status')
         const field=dialog.querySelector('.invite-url')
+        const direct=document.createElement('a')
+        direct.href=link.href
+        direct.target='_blank'
+        direct.rel='noopener noreferrer'
+        direct.textContent=where.name+'的邀请链接 ↗'
+        direct.setAttribute('aria-label','打开'+where.name+'的邀请链接')
+        direct.style.cssText='color:inherit;text-decoration:underline;text-underline-offset:3px;user-select:text;-webkit-user-select:text;-webkit-touch-callout:default'
+        status.replaceChildren(direct)
         try{
           await navigator.clipboard.writeText(link.href)
-          status.textContent='已复制'+where.name+'的链接'
+          status.replaceChildren('已复制 · ',direct)
           field.hidden=true
         }catch{
           field.hidden=false;field.value=link.href
           field.focus();field.select()
-          status.textContent='选中链接即可复制'
+          status.replaceChildren('可长按 · ',direct)
+          field.scrollIntoView({block:'nearest'})
         }
         break
       }
