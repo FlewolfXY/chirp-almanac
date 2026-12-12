@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 74" fill="none" stroke-linejoin="round">
+<defs>
+ <radialGradient id="glass" cx=".38" cy=".4" r=".74"><stop stop-color="#173f49"/><stop offset=".48" stop-color="#227076"/><stop offset="1" stop-color="#82c8ad"/></radialGradient>
+ <linearGradient id="leather"><stop stop-color="#173331"/><stop offset=".39" stop-color="#668375"/><stop offset="1" stop-color="#1c3e3c"/></linearGradient>
+ <linearGradient id="metal" x1="0" x2=".35" y1="0" y2="1"><stop stop-color="#fff1bb"/><stop offset=".55" stop-color="#dfb570"/><stop offset="1" stop-color="#a27235"/></linearGradient>
+ <g id="barrel" stroke="#302d20" stroke-width="1.65">
+ <rect x="16" y="5" width="20" height="15" rx="5" fill="url(#metal)"/>
+ <rect x="15" y="5" width="22" height="7" rx="2.5" fill="#294343"/>
+ <path d="M4 47L14 18Q22 13 37 18L40 49" fill="url(#leather)"/>
+ <path d="M12 24L14 18Q21 15 37 18L38 23Q22 20 12 24" fill="url(#metal)"/>
+ <circle cx="22" cy="49" r="19" fill="url(#metal)"/>
+ <circle cx="22" cy="49" r="14.5" fill="url(#glass)" stroke="#193732" stroke-width="2.7"/>
+ <path d="M11 47Q12 40 19 39" stroke="#fff4c9" stroke-linecap="round" stroke-width="2.7"/>
+ <path d="M30 53Q28 58 23 59" stroke="#d7f8d6" stroke-width="1.5" stroke-linecap="round"/>
+ </g>
+</defs>
+<use href="#barrel"/><use href="#barrel" transform="translate(84) scale(-1 1)"/>
+<rect x="35" y="20" width="14" height="20" rx="5" fill="url(#metal)" stroke="#3b3623" stroke-width="2"/>
+<path d="M36 24H48M36 28H48M36 32H48" stroke="#77512a" stroke-width="1.65"/>
+<circle cx="42" cy="42" r="5" stroke-width="2" stroke="#233735" fill="#d9a758"/><circle cx="42" cy="42" r="2" fill="#714e29"/>
+</svg>
