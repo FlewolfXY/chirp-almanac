@@ -2,7 +2,7 @@ import {places,W,H,count} from './data.js'
 import {clamp,mix,ease} from './motion.js'
 import {makeWorld,loadArt,tick,scenery,optics,lensSize,cueRings} from './nature.js'
 import {settings,photos,shoot,logBird,seenCount,write} from './store.js'
-import {bindJournal} from './journal.js'
+import {bindJournal} from './journal.js?v=b6e4867a27'
 import {icon,replaceIcons} from './icons.js'
 import {makeSound} from './sound.js'
 
